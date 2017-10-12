@@ -10,6 +10,7 @@ ISSUE
 - Linked Issues: optional
 
 CREATE TICKET ISSUE
+
  Users
   1. Mention IT-group users
   2.1 Enter Free text of issue description
@@ -18,6 +19,7 @@ CREATE TICKET ISSUE
   3. Receive an alert of ticket update
   4. Re-open ticket if it's not done yet.
  System
+
   1. Automatically assign to IT-users
   2. Show a link of GitHub
   3. Single Sign-on GitHub and Workplace
@@ -25,6 +27,7 @@ CREATE TICKET ISSUE
   5. Add due date of issue (1 day)
   6. Generate an ID of ticket
  IT-users 
+
   1. Receive an alert of ticket creation
   2. Log into github to edit/update ticket
   
