@@ -13,13 +13,9 @@ CREATE TICKET ISSUE
 
  Users
   1. Mention IT-group users
-
-  2.1 Enter Free text of issue description
-
-  2.2 Add attachments 
-
-  2.3 Add comment
-
+  2. Enter Free text of issue description
+   2.2. Add attachments 
+   2.3. Add comment
   3. Receive an alert of ticket update
   4. Re-open ticket if it's not done yet.
 
