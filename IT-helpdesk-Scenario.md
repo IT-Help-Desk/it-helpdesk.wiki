@@ -18,6 +18,7 @@ CREATE TICKET ISSUE
   2.3 Add comment
   3. Receive an alert of ticket update
   4. Re-open ticket if it's not done yet.
+
  System
 
   1. Automatically assign to IT-users
@@ -26,6 +27,7 @@ CREATE TICKET ISSUE
   4. Add this issue to the IT's users' event, start date = today
   5. Add due date of issue (1 day)
   6. Generate an ID of ticket
+
  IT-users 
 
   1. Receive an alert of ticket creation
